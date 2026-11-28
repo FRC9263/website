@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-11-27T19:28:49.221014+00:00",
+   "fetched": "2026-11-28T18:15:29.740342+00:00",
    "items": [
     {
      "title": "Systemcore On-sale Date Update",
@@ -41,7 +41,7 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-11-27T19:28:49.492439+00:00",
+   "fetched": "2026-11-28T18:15:30.310439+00:00",
    "items": [
     {
      "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
@@ -151,7 +151,7 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-11-27T19:28:49.600138+00:00",
+   "fetched": "2026-11-28T18:15:30.491209+00:00",
    "items": [
     {
      "title": "GXO doubling down on robotics in 2027",
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-11-27T19:28:49.600153+00:00"
+ "updated": "2026-11-28T18:15:30.491230+00:00"
 }
