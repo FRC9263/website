@@ -63,6 +63,13 @@
       <details class="season-row">
         <summary><span class="season-year">{{ r.year }}</span><span class="season-game">{{ r.game }}</span><span class="season-toggle" aria-hidden="true"></span></summary>
         <p>{{ r.summary }}</p>
+        {% for n in r.news or [] %}
+        <a class="season-news" href="{{ n.url }}">
+          <span class="season-news-label">In the news · {{ n.source }}</span>
+          <span class="season-news-title">{{ n.title }} <span aria-hidden="true">&#8599;</span></span>
+          {% if n.note %}<span class="season-news-note">{{ n.note }}</span>{% endif %}
+        </a>
+        {% endfor %}
       </details>
       {% endif %}{% endfor %}
     </div>

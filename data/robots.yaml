@@ -4,6 +4,7 @@
 #   photo: a file in static/img/robots/           e.g.  photo: robots/2026.jpg
 #   focus: which part of the photo to keep when it is cropped (optional)
 #          e.g.  focus: center bottom   or   focus: center 80%
+#   news:  articles about us that season (shown in 'Our seasons'): title, source, url, note
 #   about: a short description of that year's game, shown under the photo
 # Leave name or photo empty and the card shows a placeholder.
 
@@ -20,6 +21,11 @@ seasons:
     game: REEFSCAPE
     name: ""
     photo: robots/2025.jpg
+    news:
+      - title: Waterloo and Breslau high schools beat multiple world records in FIRST Robotics Competition
+        source: CTV News Kitchener
+        url: https://www.ctvnews.ca/kitchener/article/waterloo-and-breslau-high-schools-beat-multiple-world-records-in-first-robotics-competition/
+        note: As the first alliance with teams 4678 and 3683, we beat more than one world record at the Waterloo event.
     about: >-
       An ocean-themed game. Robots place PVC "coral" on the branches of their
       reef, clear "algae" balls into the processor or the barge net, and end

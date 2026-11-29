@@ -342,6 +342,12 @@ h2 { font-size: 2rem; font-weight: 800; }
 .season-row[open] .season-toggle::after { display: none; }
 .season-row p { margin: 0; padding: .6rem 1.25rem 1.3rem 6.75rem; max-width: 40rem; font-weight: 500; line-height: 1.55; }
 @media (max-width: 30rem) { .season-row summary { grid-template-columns: 4.2rem 1fr auto; } .season-row p { padding-left: 5.45rem; } }
+.season-news { display: grid; gap: .3rem; margin: -.4rem 1.25rem 1.3rem 6.75rem; max-width: 40rem; padding: .9rem 1rem; border: 1px solid rgba(168,240,216,.45); border-radius: 8px; color: #fff; text-decoration: none; background: rgba(255,255,255,.05); transition: background-color .15s, border-color .15s; }
+.season-news:hover { background: var(--green-deep); border-color: #a8f0d8; color: #fff; }
+.season-news-label { font: 600 .7rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: #a8f0d8; }
+.season-news-title { font-weight: 600; line-height: 1.35; }
+.season-news-note { font-size: .95rem; color: rgba(255,255,255,.8); }
+@media (max-width: 30rem) { .season-news { margin-left: 5.45rem; } }
 .seasons :focus-visible { outline-color: var(--gold); }
 
 /* ---------- How an FRC season works (About page) ---------- */
