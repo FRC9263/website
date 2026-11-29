@@ -285,7 +285,7 @@ h2 { font-size: 2rem; font-weight: 800; }
 .menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Robots page: season showcase (tabs + big photo + dark bar) ---------- */
-.showcase { --bar: #22312a; --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; margin: 0 0 1.5rem; background: var(--bar); color: #fff; }
+.showcase { --bar: #22312a; --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; margin: 0 0 1.5rem; background: var(--bar); color: #fff; border: 1px solid #ccc; border-radius: 12px; overflow: hidden; }
 .showcase-tabs { display: none; }
 .js .showcase-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: .25rem; padding: .4rem; background: var(--bar); }
 .showcase-tabs button { flex: none; white-space: nowrap;
@@ -293,7 +293,8 @@ h2 { font-size: 2rem; font-weight: 800; }
   color: #fff; background: transparent; border: 2px solid transparent; padding: .7rem 1rem; cursor: pointer;
 }
 .showcase-tabs .tab-year { margin-right: .6rem; }
-.showcase-tabs button:hover { border-color: rgba(255,255,255,.3); }
+.showcase-tabs button { border-radius: 6px; transition: background-color .15s, border-color .15s; }
+.showcase-tabs button:hover { background: var(--green-deep); border-color: var(--green-deep); }
 .showcase-tabs button[aria-selected="true"] { border-color: #7fd8c0; background: #2a3d35; }
 .js .showcase-panel[data-hidden] { display: none; }
 .showcase-panel + .showcase-panel { border-top: 2px solid rgba(255,255,255,.15); }
