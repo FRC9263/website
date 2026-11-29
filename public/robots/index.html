@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/site.css?v=ca5b639c">
+  <link rel="stylesheet" href="/css/site.css?v=dcac04ed">
 </head>
 <body class="">
   <a class="skip" href="#main">Skip to content</a>
@@ -58,80 +58,143 @@
   <p class="lede">Every season we build a new robot from scratch for that year's game.</p>
 </header>
 <div class="wrap">
-  <ul class="robot-grid">
+  <section class="showcase" aria-label="Robots by season">
     
-    <li class="robot robot-next">
-      <div class="robot-photo robot-empty"><span>Build starts at kickoff in January</span></div>
-      <div class="robot-text">
-        <p class="robot-year">2027</p>
-        <h2>BIOCORE</h2>
-        <p>Next season's robot. Follow along on <a href="https://www.instagram.com/frc9263/">Instagram</a>.</p>
+    <div class="showcase-tabs" role="tablist" aria-label="Season">
+      
+      <button type="button" role="tab" id="tab-2026" aria-controls="season-2026"
+              aria-selected="true">
+        <span class="tab-year">2026</span> <span class="tab-game">REBUILT</span>
+      </button>
+      
+      <button type="button" role="tab" id="tab-2025" aria-controls="season-2025"
+              aria-selected="false" tabindex="-1">
+        <span class="tab-year">2025</span> <span class="tab-game">REEFSCAPE</span>
+      </button>
+      
+      <button type="button" role="tab" id="tab-2024" aria-controls="season-2024"
+              aria-selected="false" tabindex="-1">
+        <span class="tab-year">2024</span> <span class="tab-game">CRESCENDO</span>
+      </button>
+      
+      <button type="button" role="tab" id="tab-2023" aria-controls="season-2023"
+              aria-selected="false" tabindex="-1">
+        <span class="tab-year">2023</span> <span class="tab-game">CHARGED UP</span>
+      </button>
+      
+    </div>
+
+    
+    <article class="showcase-panel" id="season-2026" role="tabpanel" aria-labelledby="tab-2026">
+      <div class="showcase-media">
+        
+        <div class="showcase-empty"><img src="/img/logo.png" alt="" width="120" height="120"><span>Photo coming soon</span></div>
+        
       </div>
-    </li>
-    
-    
-    <li class="robot">
-      
-      <div class="robot-photo robot-empty"><img src="/img/logo.png" alt="" width="96" height="96"><span>Photo coming soon</span></div>
-      
-      <div class="robot-text">
-        <p class="robot-year">2026 · REBUILT</p>
-        <h2>2026 robot</h2>
-        <p>REBUILT season. Competed at the Waterloo and Niagara College district events and qualified for the FIRST Ontario Provincial Championship.</p>
-        <p class="robot-links">
-          <a href="https://www.thebluealliance.com/team/9263/2026">The Blue Alliance</a>
-          <a href="https://frc-events.firstinspires.org/2026/team/9263">FRC Events</a>
+      <div class="showcase-bar">
+        <div>
+          <p class="showcase-label">2026 season</p>
+          <h2>REBUILT</h2>
+          
+        </div>
+        <p class="showcase-text">REBUILT season. Competed at the Waterloo and Niagara College district events and qualified for the FIRST Ontario Provincial Championship.</p>
+        <p class="showcase-links">
+          <a href="https://frc-events.firstinspires.org/2026/team/9263">2026 results <span aria-hidden="true">&#8599;</span></a>
+          <a href="https://www.thebluealliance.com/team/9263/2026">The Blue Alliance <span aria-hidden="true">&#8599;</span></a>
         </p>
       </div>
-    </li>
+    </article>
     
-    <li class="robot">
-      
-      <div class="robot-photo robot-empty"><img src="/img/logo.png" alt="" width="96" height="96"><span>Photo coming soon</span></div>
-      
-      <div class="robot-text">
-        <p class="robot-year">2025 · REEFSCAPE</p>
-        <h2>2025 robot</h2>
-        <p>REEFSCAPE season. Won the University of Waterloo District Event, our first event win and first blue banner.</p>
-        <p class="robot-links">
-          <a href="https://www.thebluealliance.com/team/9263/2025">The Blue Alliance</a>
-          <a href="https://frc-events.firstinspires.org/2025/team/9263">FRC Events</a>
+    <article class="showcase-panel" id="season-2025" role="tabpanel" aria-labelledby="tab-2025" data-hidden>
+      <div class="showcase-media">
+        
+        <div class="showcase-empty"><img src="/img/logo.png" alt="" width="120" height="120"><span>Photo coming soon</span></div>
+        
+      </div>
+      <div class="showcase-bar">
+        <div>
+          <p class="showcase-label">2025 season</p>
+          <h2>REEFSCAPE</h2>
+          
+        </div>
+        <p class="showcase-text">REEFSCAPE season. Won the University of Waterloo District Event, our first event win and first blue banner.</p>
+        <p class="showcase-links">
+          <a href="https://frc-events.firstinspires.org/2025/team/9263">2025 results <span aria-hidden="true">&#8599;</span></a>
+          <a href="https://www.thebluealliance.com/team/9263/2025">The Blue Alliance <span aria-hidden="true">&#8599;</span></a>
         </p>
       </div>
-    </li>
+    </article>
     
-    <li class="robot">
-      
-      <div class="robot-photo robot-empty"><img src="/img/logo.png" alt="" width="96" height="96"><span>Photo coming soon</span></div>
-      
-      <div class="robot-text">
-        <p class="robot-year">2024 · CRESCENDO</p>
-        <h2>2024 robot</h2>
-        <p>CRESCENDO season, our second year in the Ontario district.</p>
-        <p class="robot-links">
-          <a href="https://www.thebluealliance.com/team/9263/2024">The Blue Alliance</a>
-          <a href="https://frc-events.firstinspires.org/2024/team/9263">FRC Events</a>
+    <article class="showcase-panel" id="season-2024" role="tabpanel" aria-labelledby="tab-2024" data-hidden>
+      <div class="showcase-media">
+        
+        <div class="showcase-empty"><img src="/img/logo.png" alt="" width="120" height="120"><span>Photo coming soon</span></div>
+        
+      </div>
+      <div class="showcase-bar">
+        <div>
+          <p class="showcase-label">2024 season</p>
+          <h2>CRESCENDO</h2>
+          
+        </div>
+        <p class="showcase-text">CRESCENDO season, our second year in the Ontario district.</p>
+        <p class="showcase-links">
+          <a href="https://frc-events.firstinspires.org/2024/team/9263">2024 results <span aria-hidden="true">&#8599;</span></a>
+          <a href="https://www.thebluealliance.com/team/9263/2024">The Blue Alliance <span aria-hidden="true">&#8599;</span></a>
         </p>
       </div>
-    </li>
+    </article>
     
-    <li class="robot">
-      
-      <div class="robot-photo robot-empty"><img src="/img/logo.png" alt="" width="96" height="96"><span>Photo coming soon</span></div>
-      
-      <div class="robot-text">
-        <p class="robot-year">2023 · CHARGED UP</p>
-        <h2>2023 robot</h2>
-        <p>Rookie year. Won the Rookie All Star Award and Highest Rookie Seed at the Western University Engineering Event, then the Rookie Inspiration Award at the FIRST Ontario Provincial Championship.</p>
-        <p class="robot-links">
-          <a href="https://www.thebluealliance.com/team/9263/2023">The Blue Alliance</a>
-          <a href="https://frc-events.firstinspires.org/2023/team/9263">FRC Events</a>
+    <article class="showcase-panel" id="season-2023" role="tabpanel" aria-labelledby="tab-2023" data-hidden>
+      <div class="showcase-media">
+        
+        <div class="showcase-empty"><img src="/img/logo.png" alt="" width="120" height="120"><span>Photo coming soon</span></div>
+        
+      </div>
+      <div class="showcase-bar">
+        <div>
+          <p class="showcase-label">2023 season</p>
+          <h2>CHARGED UP</h2>
+          
+        </div>
+        <p class="showcase-text">Rookie year. Won the Rookie All Star Award and Highest Rookie Seed at the Western University Engineering Event, then the Rookie Inspiration Award at the FIRST Ontario Provincial Championship.</p>
+        <p class="showcase-links">
+          <a href="https://frc-events.firstinspires.org/2023/team/9263">2023 results <span aria-hidden="true">&#8599;</span></a>
+          <a href="https://www.thebluealliance.com/team/9263/2023">The Blue Alliance <span aria-hidden="true">&#8599;</span></a>
         </p>
       </div>
-    </li>
+    </article>
     
-  </ul>
+  </section>
+
+  
+  <p class="showcase-next"><strong>2027 · BIOCORE</strong>
+    Next season's robot. Build starts at kickoff in January. Follow along on <a href="https://www.instagram.com/frc9263/">Instagram</a>.</p>
+  
 </div>
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.showcase-tabs [role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).toggleAttribute('data-hidden', !on);
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { select(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      select(tabs[(j + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+</script>
 
   </main>
 
