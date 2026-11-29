@@ -5,36 +5,97 @@
   <h1>Our robots</h1>
   <p class="lede">Every season we build a new robot from scratch for that year's game.</p>
 </header>
-<div class="wrap">
-  <ul class="robot-grid">
-    {% if site.this_season %}
-    <li class="robot robot-next">
-      <div class="robot-photo robot-empty"><span>Build starts at kickoff in January</span></div>
-      <div class="robot-text">
-        <p class="robot-year">{{ site.this_season.year }}</p>
-        <h2>{{ site.this_season.game }}</h2>
-        <p>Next season's robot. Follow along on <a href="{{ site.instagram }}">Instagram</a>.</p>
-      </div>
-    </li>
-    {% endif %}
+<div class="showcase-wrap">
+  <section class="showcase" aria-label="Robots by season">
+    {# Season tabs. Without JavaScript the tabs are hidden and every season shows, one after another. #}
+    <div class="showcase-tabs" role="tablist" aria-label="Season">
+      {% for r in robots.seasons %}
+      <button type="button" role="tab" id="tab-{{ r.year }}" aria-controls="season-{{ r.year }}"
+              aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %}>
+        <span class="tab-year">{{ r.year }}</span> <span class="tab-game">{{ r.game }}</span>
+      </button>
+      {% endfor %}
+    </div>
+
     {% for r in robots.seasons %}
-    <li class="robot">
-      {% if r.photo %}
-      <img class="robot-photo" src="/img/{{ r.photo }}" alt="{{ r.name or 'Our ' ~ r.year ~ ' robot' }}" loading="lazy">
-      {% else %}
-      <div class="robot-photo robot-empty"><img src="/img/logo.png" alt="" width="96" height="96"><span>Photo coming soon</span></div>
-      {% endif %}
-      <div class="robot-text">
-        <p class="robot-year">{{ r.year }} · {{ r.game }}</p>
-        <h2>{{ r.name or (r.year ~ ' robot') }}</h2>
-        {% if r.summary %}<p>{{ r.summary }}</p>{% endif %}
-        <p class="robot-links">
-          <a href="https://www.thebluealliance.com/team/{{ site.team_number }}/{{ r.year }}">The Blue Alliance</a>
-          <a href="https://frc-events.firstinspires.org/{{ r.year }}/team/{{ site.team_number }}">FRC Events</a>
+    <article class="showcase-panel" id="season-{{ r.year }}" role="tabpanel" aria-labelledby="tab-{{ r.year }}"{% if not loop.first %} data-hidden{% endif %}>
+      <div class="showcase-media">
+        {% if r.photo %}
+        <img src="/img/{{ r.photo }}"{% if r.focus %} style="object-position: {{ r.focus }}"{% endif %} alt="{{ r.name or 'Our ' ~ r.year ~ ' robot' }}" loading="lazy">
+        <a class="showcase-open" href="/img/{{ r.photo }}" aria-label="Open full-size photo">&#8599;</a>
+        {% else %}
+        <div class="showcase-empty"><img src="/img/logo.png" alt="" width="120" height="120"><span>Photo coming soon</span></div>
+        {% endif %}
+      </div>
+      <div class="showcase-bar">
+        <div>
+          <p class="showcase-label">{{ r.year }} season</p>
+          <h2>{{ r.game }}</h2>
+          {% if r.name %}<p class="showcase-name">Robot: {{ r.name }}</p>{% endif %}
+        </div>
+        {% if r.about %}<p class="showcase-text">{{ r.about }}</p>{% endif %}
+        <p class="showcase-links">
+          <a href="https://frc-events.firstinspires.org/{{ r.year }}/team/{{ site.team_number }}">{{ r.year }} results <span aria-hidden="true">&#8599;</span></a>
+          <a href="https://www.thebluealliance.com/team/{{ site.team_number }}/{{ r.year }}">The Blue Alliance <span aria-hidden="true">&#8599;</span></a>
         </p>
       </div>
-    </li>
+    </article>
     {% endfor %}
-  </ul>
+  </section>
 </div>
+
+{# Competition history: what we did each season (text from history: in site.yaml) #}
+<section class="seasons" aria-labelledby="seasons-title">
+  <div class="wrap seasons-inner">
+    <div class="seasons-head">
+      <p class="seasons-label">Competition history</p>
+      <h2 id="seasons-title">Our seasons.</h2>
+      <a class="seasons-link" href="https://www.thebluealliance.com/team/{{ site.team_number }}">Full match history <span aria-hidden="true">&#8599;</span></a>
+    </div>
+    <div class="seasons-list">
+      {% if site.this_season %}
+      <details class="season-row">
+        <summary><span class="season-year">{{ site.this_season.year }}</span><span class="season-game">{{ site.this_season.game }}</span><span class="season-toggle" aria-hidden="true"></span></summary>
+        <p>Our next season starts with kickoff in January, when FIRST reveals the game.</p>
+      </details>
+      {% endif %}
+      {% for r in robots.seasons %}{% if r.summary %}
+      <details class="season-row">
+        <summary><span class="season-year">{{ r.year }}</span><span class="season-game">{{ r.game }}</span><span class="season-toggle" aria-hidden="true"></span></summary>
+        <p>{{ r.summary }}</p>
+        {% for n in r.news or [] %}
+        <a class="season-news" href="{{ n.url }}">
+          <span class="season-news-label">In the news · {{ n.source }}</span>
+          <span class="season-news-title">{{ n.title }} <span aria-hidden="true">&#8599;</span></span>
+          {% if n.note %}<span class="season-news-note">{{ n.note }}</span>{% endif %}
+        </a>
+        {% endfor %}
+      </details>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.showcase-tabs [role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).toggleAttribute('data-hidden', !on);
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { select(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      select(tabs[(j + tabs.length) % tabs.length], true);
+    });
+  });
+})();
+</script>
 {% endblock %}

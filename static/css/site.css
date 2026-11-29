@@ -284,19 +284,71 @@ h2 { font-size: 2rem; font-weight: 800; }
 /* The word "Menu" is for screen readers only; on screen it is just the three lines */
 .menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* ---------- Robots page ---------- */
-.robot-grid { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
-.robot { background: var(--mist); border-top: 6px solid var(--green); display: flex; flex-direction: column; }
-.robot-next { border-top-color: var(--gold); }
-.robot-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.robot-empty { display: grid; place-content: center; justify-items: center; gap: .6rem; background: #dde6e1; color: var(--muted); font-weight: 600; text-align: center; padding: 1rem; }
-.robot-empty img { width: 96px; height: 96px; opacity: .55; border-radius: 50%; }
-.robot-next .robot-empty { background: var(--green-deep); color: #fff; font: 600 1.4rem/1.2 var(--display); }
-.robot-text { padding: 1rem 1.2rem 1.2rem; }
-.robot-year { margin: 0; color: var(--green-deep); font-weight: 600; }
-.robot-text h2 { font-size: 2rem; margin: .1rem 0 .4rem; }
-.robot-text p { margin: 0 0 .6rem; }
-.robot-links { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-weight: 600; margin-bottom: 0 !important; }
+/* Wider than the normal page column so the photos get more of the screen */
+.showcase-wrap { width: min(100% - 2rem, 92rem); margin-inline: auto; }
+
+/* ---------- Robots page: season showcase (tabs + big photo + dark bar) ---------- */
+.showcase { --bar: #22312a; --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; margin: 0 0 1.5rem; background: var(--bar); color: #fff; border: 1px solid #ccc; border-radius: 12px; overflow: hidden; }
+.showcase-tabs { display: none; }
+.js .showcase-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: .25rem; padding: .4rem; background: var(--bar); }
+.showcase-tabs button { flex: none; white-space: nowrap;
+  font: 500 .8rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase;
+  color: #fff; background: transparent; border: 2px solid transparent; padding: .7rem 1rem; cursor: pointer;
+}
+.showcase-tabs .tab-year { margin-right: .6rem; }
+.showcase-tabs button { border-radius: 6px; transition: background-color .15s, border-color .15s; }
+.showcase-tabs button:hover { background: var(--green-deep); border-color: var(--green-deep); }
+.showcase-tabs button[aria-selected="true"] { border-color: #7fd8c0; background: #2a3d35; }
+.js .showcase-panel[data-hidden] { display: none; }
+.showcase-panel + .showcase-panel { border-top: 2px solid rgba(255,255,255,.15); }
+.js .showcase-panel + .showcase-panel { border-top: 0; }
+.showcase-media { position: relative; aspect-ratio: 16 / 10; background: var(--green-deep); }
+.showcase-media > img { width: 100%; height: 100%; object-fit: cover; }
+.showcase-empty { height: 100%; display: grid; place-content: center; justify-items: center; gap: .8rem; color: rgba(255,255,255,.75); font: 500 .8rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.showcase-empty img { width: 120px; height: 120px; opacity: .35; border-radius: 50%; }
+.showcase-open {
+  position: absolute; right: 1rem; bottom: 1rem; width: 2.6rem; height: 2.6rem; border-radius: 50%;
+  display: grid; place-content: center; background: rgba(23,34,30,.8); color: #fff; text-decoration: none; font-size: 1.2rem;
+}
+.showcase-bar { display: grid; gap: 1rem 2rem; padding: 1.5rem 1.25rem 1.75rem; align-items: end; }
+@media (min-width: 48rem) { .showcase-bar { grid-template-columns: 1fr minmax(0, 1.3fr) auto; padding: 2rem; } }
+.showcase-label { margin: 0 0 .5rem; font: 500 .8rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.8); }
+.showcase-bar h2 { font-size: clamp(2.6rem, 6vw, 3.8rem); font-weight: 800; line-height: .9; margin: 0; text-transform: uppercase; }
+.showcase-name { margin: .5rem 0 0; color: var(--gold); font-weight: 600; }
+.showcase-text { margin: 0; font-weight: 500; line-height: 1.45; }
+.showcase-links { margin: 0; display: flex; flex-direction: column; gap: .7rem; }
+.showcase-links a { color: #fff; font-weight: 600; text-decoration: none; border-bottom: 2px solid rgba(255,255,255,.7); padding-bottom: .3rem; white-space: nowrap; display: flex; justify-content: space-between; gap: 1.5rem; }
+.showcase-links a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+.showcase :focus-visible { outline-color: var(--gold); }
+
+/* Competition history ("Our seasons.") under the showcase */
+.seasons { --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; background: linear-gradient(180deg, #275a3f, #1f4535); color: #fff; padding: 3.5rem 0 4rem; margin-top: 2.5rem; }
+.seasons-inner { display: grid; gap: 2rem 4rem; }
+@media (min-width: 56rem) { .seasons-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: start; } }
+.seasons-label { margin: 0 0 1rem; font: 600 .75rem/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #a8f0d8; display: flex; align-items: center; gap: .6rem; }
+.seasons-label::before { content: ""; width: 1.2rem; border-top: 1px solid #a8f0d8; }
+.seasons-head h2 { font-size: clamp(3.5rem, 9vw, 6.5rem); font-weight: 800; line-height: .88; letter-spacing: -.02em; margin: 0 0 1.75rem; }
+.seasons-link { color: #fff; font-weight: 600; text-decoration: none; display: inline-flex; gap: 1rem; border-bottom: 2px solid rgba(255,255,255,.8); padding-bottom: .3rem; }
+.seasons-link:hover { color: var(--gold); border-bottom-color: var(--gold); }
+.seasons-list { border-top: 1px solid rgba(255,255,255,.2); }
+.season-row { border-left: 2px solid #7fd8c0; border-bottom: 1px solid rgba(255,255,255,.2); }
+.season-row summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 5.5rem 1fr auto; align-items: center; background: linear-gradient(90deg, rgba(255,255,255,.08), rgba(255,255,255,0) 85%); transition: background-color .15s; }
+.season-row summary::-webkit-details-marker { display: none; }
+.season-row summary:hover { background-color: var(--green-deep); }
+.season-year { align-self: stretch; display: grid; align-items: center; padding: 0 .9rem; font: 600 .8rem/1 var(--mono); letter-spacing: .06em; background: rgba(255,255,255,.06); }
+.season-game { font: 800 clamp(1.8rem, 4vw, 2.6rem)/1 var(--display); text-transform: uppercase; padding: .9rem 1.25rem .7rem; }
+.season-toggle { align-self: start; width: 1.1rem; height: 2px; background: #a8f0d8; margin: 1.6rem 1.1rem 0 0; position: relative; }
+.season-toggle::after { content: ""; position: absolute; left: 50%; top: -.5rem; height: 1.1rem; border-left: 2px solid #a8f0d8; transform: translateX(-50%); }
+.season-row[open] .season-toggle::after { display: none; }
+.season-row p { margin: 0; padding: .6rem 1.25rem 1.3rem 6.75rem; max-width: 40rem; font-weight: 500; line-height: 1.55; }
+@media (max-width: 30rem) { .season-row summary { grid-template-columns: 4.2rem 1fr auto; } .season-row p { padding-left: 5.45rem; } }
+.season-news { display: grid; gap: .3rem; margin: -.4rem 1.25rem 1.3rem 6.75rem; max-width: 40rem; padding: .9rem 1rem; border: 1px solid rgba(168,240,216,.45); border-radius: 8px; color: #fff; text-decoration: none; background: rgba(255,255,255,.05); transition: background-color .15s, border-color .15s; }
+.season-news:hover { background: var(--green-deep); border-color: #a8f0d8; color: #fff; }
+.season-news-label { font: 600 .7rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: #a8f0d8; }
+.season-news-title { font-weight: 600; line-height: 1.35; }
+.season-news-note { font-size: .95rem; color: rgba(255,255,255,.8); }
+@media (max-width: 30rem) { .season-news { margin-left: 5.45rem; } }
+.seasons :focus-visible { outline-color: var(--gold); }
 
 /* ---------- How an FRC season works (About page) ---------- */
 .prose > .season { max-width: none; padding-top: .5rem; }

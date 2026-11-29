@@ -2,10 +2,48 @@
 # The season write-up comes from `history:` in site.yaml (matched by year), so it's written once.
 #   name:  the robot's name, if it has one       e.g.  name: Simba
 #   photo: a file in static/img/robots/           e.g.  photo: robots/2026.jpg
+#   focus: which part of the photo to keep when it is cropped (optional)
+#          e.g.  focus: center bottom   or   focus: center 80%
+#   news:  articles about us that season (shown in 'Our seasons'): title, source, url, note
+#   about: a short description of that year's game, shown under the photo
 # Leave name or photo empty and the card shows a placeholder.
 
 seasons:
-  - { year: 2026, game: REBUILT,    name: "", photo: "" }
-  - { year: 2025, game: REEFSCAPE,  name: "", photo: "" }
-  - { year: 2024, game: CRESCENDO,  name: "", photo: "" }
-  - { year: 2023, game: CHARGED UP, name: "", photo: "" }
+  - year: 2026
+    game: REBUILT
+    name: ""
+    photo: robots/2026.jpg
+    about: >-
+      Alliances shoot yellow foam balls, called fuel, into their hub. The hub
+      switches between active and inactive during the match, so timing matters.
+      Robots cross bumps and trenches, then finish by climbing the tower.
+  - year: 2025
+    game: REEFSCAPE
+    name: ""
+    photo: robots/2025.jpg
+    news:
+      - title: Waterloo and Breslau high schools beat multiple world records in FIRST Robotics Competition
+        source: CTV News Kitchener
+        url: https://www.ctvnews.ca/kitchener/article/waterloo-and-breslau-high-schools-beat-multiple-world-records-in-first-robotics-competition/
+        note: As the first alliance with teams 4678 and 3683, we beat more than one world record at the Waterloo event.
+    about: >-
+      An ocean-themed game. Robots place PVC "coral" on the branches of their
+      reef, clear "algae" balls into the processor or the barge net, and end
+      the match by climbing a cage on the barge.
+  - year: 2024
+    game: CRESCENDO
+    name: ""
+    photo: robots/2024.jpg
+    focus: center 85%
+    about: >-
+      A music-themed game. Robots score foam rings, called notes, in the speaker
+      and the amp. Notes in the amp let the human player amplify the speaker for
+      extra points. The match ends with robots climbing chains on the stage.
+  - year: 2023
+    game: CHARGED UP
+    name: ""
+    photo: robots/2023.jpg
+    about: >-
+      An energy-themed game. Robots pick up yellow cones and purple cubes, place
+      them on their grid, and drive onto the tilting charge station, scoring
+      more when it ends up level.
