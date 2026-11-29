@@ -33,7 +33,7 @@
           <h2>{{ r.game }}</h2>
           {% if r.name %}<p class="showcase-name">Robot: {{ r.name }}</p>{% endif %}
         </div>
-        {% if r.summary %}<p class="showcase-text">{{ r.summary }}</p>{% endif %}
+        {% if r.about %}<p class="showcase-text">{{ r.about }}</p>{% endif %}
         <p class="showcase-links">
           <a href="https://frc-events.firstinspires.org/{{ r.year }}/team/{{ site.team_number }}">{{ r.year }} results <span aria-hidden="true">&#8599;</span></a>
           <a href="https://www.thebluealliance.com/team/{{ site.team_number }}/{{ r.year }}">The Blue Alliance <span aria-hidden="true">&#8599;</span></a>
@@ -43,11 +43,32 @@
     {% endfor %}
   </section>
 
-  {% if site.this_season %}
-  <p class="showcase-next"><strong>{{ site.this_season.year }} · {{ site.this_season.game }}</strong>
-    Next season's robot. Build starts at kickoff in January. Follow along on <a href="{{ site.instagram }}">Instagram</a>.</p>
-  {% endif %}
 </div>
+
+{# Competition history: what we did each season (text from history: in site.yaml) #}
+<section class="seasons" aria-labelledby="seasons-title">
+  <div class="wrap seasons-inner">
+    <div class="seasons-head">
+      <p class="seasons-label">Competition history</p>
+      <h2 id="seasons-title">Our seasons.</h2>
+      <a class="seasons-link" href="https://www.thebluealliance.com/team/{{ site.team_number }}">Full match history <span aria-hidden="true">&#8599;</span></a>
+    </div>
+    <div class="seasons-list">
+      {% if site.this_season %}
+      <details class="season-row" open>
+        <summary><span class="season-year">{{ site.this_season.year }}</span><span class="season-game">{{ site.this_season.game }}</span><span class="season-toggle" aria-hidden="true"></span></summary>
+        <p>Our next season starts with kickoff in January, when FIRST reveals the game.</p>
+      </details>
+      {% endif %}
+      {% for r in robots.seasons %}{% if r.summary %}
+      <details class="season-row" open>
+        <summary><span class="season-year">{{ r.year }}</span><span class="season-game">{{ r.game }}</span><span class="season-toggle" aria-hidden="true"></span></summary>
+        <p>{{ r.summary }}</p>
+      </details>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
 <script>
 (function () {
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.showcase-tabs [role="tab"]'));
