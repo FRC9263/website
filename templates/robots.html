@@ -5,7 +5,7 @@
   <h1>Our robots</h1>
   <p class="lede">Every season we build a new robot from scratch for that year's game.</p>
 </header>
-<div class="wrap">
+<div class="showcase-wrap">
   <section class="showcase" aria-label="Robots by season">
     {# Season tabs. Without JavaScript the tabs are hidden and every season shows, one after another. #}
     <div class="showcase-tabs" role="tablist" aria-label="Season">
@@ -42,7 +42,6 @@
     </article>
     {% endfor %}
   </section>
-
 </div>
 
 {# Competition history: what we did each season (text from history: in site.yaml) #}
@@ -55,13 +54,13 @@
     </div>
     <div class="seasons-list">
       {% if site.this_season %}
-      <details class="season-row" open>
+      <details class="season-row">
         <summary><span class="season-year">{{ site.this_season.year }}</span><span class="season-game">{{ site.this_season.game }}</span><span class="season-toggle" aria-hidden="true"></span></summary>
         <p>Our next season starts with kickoff in January, when FIRST reveals the game.</p>
       </details>
       {% endif %}
       {% for r in robots.seasons %}{% if r.summary %}
-      <details class="season-row" open>
+      <details class="season-row">
         <summary><span class="season-year">{{ r.year }}</span><span class="season-game">{{ r.game }}</span><span class="season-toggle" aria-hidden="true"></span></summary>
         <p>{{ r.summary }}</p>
       </details>
