@@ -21,7 +21,7 @@
     <article class="showcase-panel" id="season-{{ r.year }}" role="tabpanel" aria-labelledby="tab-{{ r.year }}"{% if not loop.first %} data-hidden{% endif %}>
       <div class="showcase-media">
         {% if r.photo %}
-        <img src="/img/{{ r.photo }}" alt="{{ r.name or 'Our ' ~ r.year ~ ' robot' }}" loading="lazy">
+        <img src="/img/{{ r.photo }}"{% if r.focus %} style="object-position: {{ r.focus }}"{% endif %} alt="{{ r.name or 'Our ' ~ r.year ~ ' robot' }}" loading="lazy">
         <a class="showcase-open" href="/img/{{ r.photo }}" aria-label="Open full-size photo">&#8599;</a>
         {% else %}
         <div class="showcase-empty"><img src="/img/logo.png" alt="" width="120" height="120"><span>Photo coming soon</span></div>

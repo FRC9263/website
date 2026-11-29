@@ -2,10 +2,12 @@
 # The season write-up comes from `history:` in site.yaml (matched by year), so it's written once.
 #   name:  the robot's name, if it has one       e.g.  name: Simba
 #   photo: a file in static/img/robots/           e.g.  photo: robots/2026.jpg
+#   focus: which part of the photo to keep when it is cropped (optional)
+#          e.g.  focus: center bottom   or   focus: center 80%
 # Leave name or photo empty and the card shows a placeholder.
 
 seasons:
-  - { year: 2026, game: REBUILT,    name: "", photo: "" }
-  - { year: 2025, game: REEFSCAPE,  name: "", photo: "" }
-  - { year: 2024, game: CRESCENDO,  name: "", photo: "" }
-  - { year: 2023, game: CHARGED UP, name: "", photo: "" }
+  - { year: 2026, game: REBUILT,    name: "", photo: "robots/2026.jpg" }
+  - { year: 2025, game: REEFSCAPE,  name: "", photo: "robots/2025.jpg" }
+  - { year: 2024, game: CRESCENDO,  name: "", photo: "robots/2024.jpg", focus: "center 85%" }
+  - { year: 2023, game: CHARGED UP, name: "", photo: "robots/2023.jpg" }
