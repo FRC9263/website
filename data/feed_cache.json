@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-11-29T18:42:45.621781+00:00",
+   "fetched": "2026-11-30T23:24:39.491717+00:00",
    "items": [
     {
      "title": "Systemcore On-sale Date Update",
@@ -41,7 +41,7 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-11-29T18:42:46.084491+00:00",
+   "fetched": "2026-11-30T23:24:39.999873+00:00",
    "items": [
     {
      "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
@@ -151,8 +151,36 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-11-29T18:42:46.262346+00:00",
+   "fetched": "2026-11-30T23:24:40.147609+00:00",
    "items": [
+    {
+     "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+     "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-11-30T21:27:48+00:00"
+    },
+    {
+     "title": "China imposes export controls on robotics",
+     "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-11-30T21:04:29+00:00"
+    },
+    {
+     "title": "Why humanoids need more than position feedback",
+     "link": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-11-30T18:22:07+00:00"
+    },
+    {
+     "title": "Can robots help America build nuclear reactors faster?",
+     "link": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-11-30T17:35:20+00:00"
+    },
     {
      "title": "GXO doubling down on robotics in 2027",
      "link": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
@@ -229,37 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-11-20T17:04:28+00:00"
-    },
-    {
-     "title": "Robotics enters its post-Jensen Huang era",
-     "link": "https://www.therobotreport.com/robotics-enters-its-post-jensen-huang-era/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-20T03:06:28+00:00"
-    },
-    {
-     "title": "What industrial drone deployments reveal about real-world autonomy challenges",
-     "link": "https://www.therobotreport.com/what-industrial-drone-deployments-reveal-about-real-world-autonomy-challenges/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-19T17:01:55+00:00"
-    },
-    {
-     "title": "Humyn Labs raises $47M to collect real-world data for robotics",
-     "link": "https://www.therobotreport.com/humyn-labs-raises-47m-to-collect-real-world-data-for-robotics/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-18T22:43:06+00:00"
-    },
-    {
-     "title": "From Commercial Scale to Embodied Intelligence: The Next Challenge for Robotics",
-     "link": "https://www.therobotreport.com/from-commercial-scale-to-embodied-intelligence-the-next-challenge-for-robotics/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-18T18:00:09+00:00"
     }
    ]
   }
  },
- "updated": "2026-11-29T18:42:46.262359+00:00"
+ "updated": "2026-11-30T23:24:40.147626+00:00"
 }
