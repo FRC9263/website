@@ -1,8 +1,15 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-02T08:00:32.755040+00:00",
+   "fetched": "2026-12-03T12:38:09.021358+00:00",
    "items": [
+    {
+     "title": "Systemcore Shipping Details",
+     "link": "https://www.firstinspires.org/community-blog/2026-systemcore-shipping-details",
+     "source": "FIRST",
+     "group": "frc",
+     "date": "2026-12-02T19:43:17+00:00"
+    },
     {
      "title": "Systemcore On-sale Date Update",
      "link": "https://www.firstinspires.org/community-blog/2026-systemcore-on-sale-date-update",
@@ -30,18 +37,11 @@
      "source": "FIRST",
      "group": "frc",
      "date": "2026-10-22T16:18:04+00:00"
-    },
-    {
-     "title": "Digital Animation Award for FIRST CANOPY Season",
-     "link": "https://www.firstinspires.org/community-blog/2026-digital-animation-award-for-first-canopy-season",
-     "source": "FIRST",
-     "group": "frc",
-     "date": "2026-10-20T15:48:55+00:00"
     }
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-02T08:00:33.267136+00:00",
+   "fetched": "2026-12-03T12:38:09.548727+00:00",
    "items": [
     {
      "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
@@ -151,8 +151,29 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-02T08:00:33.493350+00:00",
+   "fetched": "2026-12-03T12:38:09.706287+00:00",
    "items": [
+    {
+     "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+     "link": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-02T22:37:42+00:00"
+    },
+    {
+     "title": "Enchanted Tools enters liquidation, seeks buyer",
+     "link": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-02T17:34:07+00:00"
+    },
+    {
+     "title": "RealSense left one big company. Why is it joining another?",
+     "link": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-02T13:00:33+00:00"
+    },
     {
      "title": "Top 10 robotics stories of November 2026",
      "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
@@ -236,30 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-11-24T14:48:57+00:00"
-    },
-    {
-     "title": "How does Orchard AI fit into John Deere’s technology portfolio?",
-     "link": "https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-23T20:29:55+00:00"
-    },
-    {
-     "title": "Special Report: Engineering Focus on Motion Control",
-     "link": "https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-23T15:16:26+00:00"
-    },
-    {
-     "title": "NVIDIA reinstates Jensen Huang after 11-day absence",
-     "link": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-23T14:20:46+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-02T08:00:33.493365+00:00"
+ "updated": "2026-12-03T12:38:09.706301+00:00"
 }
