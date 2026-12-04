@@ -32,3 +32,8 @@ FIRST Ontario Provincial Championship.
 
 - [The Blue Alliance](https://www.thebluealliance.com/team/9263)
 - [FRC Events (official)](https://frc-events.firstinspires.org/team/9263)
+
+## Test section
+
+This is a sample section added by Claude to test the GitHub and Cloudflare
+connection. It will be removed before anything goes live.
