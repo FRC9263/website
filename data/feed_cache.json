@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-03T12:38:09.021358+00:00",
+   "fetched": "2026-12-04T19:04:10.715184+00:00",
    "items": [
     {
      "title": "Systemcore Shipping Details",
@@ -41,8 +41,15 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-03T12:38:09.548727+00:00",
+   "fetched": "2026-12-04T19:04:11.105089+00:00",
    "items": [
+    {
+     "title": "Video Friday: The Robot You’ll Want to Hug",
+     "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-04T17:00:01+00:00"
+    },
     {
      "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
      "link": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
@@ -140,19 +147,26 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-10-16T16:30:02+00:00"
-    },
-    {
-     "title": "Q&A: Mars Perseverance Rover Sets a Distance Record",
-     "link": "https://spectrum.ieee.org/mars-rover-distance-record",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-10-13T15:02:04+00:00"
     }
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-03T12:38:09.706287+00:00",
+   "fetched": "2026-12-04T19:04:11.367823+00:00",
    "items": [
+    {
+     "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+     "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-03T22:58:50+00:00"
+    },
+    {
+     "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+     "link": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-03T20:12:30+00:00"
+    },
     {
      "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
      "link": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
@@ -243,23 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-11-25T17:00:07+00:00"
-    },
-    {
-     "title": "Robotics Summit 2027 opens call for speakers",
-     "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-24T18:03:37+00:00"
-    },
-    {
-     "title": "SoftBank acquires Marc Raibert’s Robotics and AI Institute",
-     "link": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-24T14:48:57+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-03T12:38:09.706301+00:00"
+ "updated": "2026-12-04T19:04:11.367836+00:00"
 }
