@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-04T19:04:10.715184+00:00",
+   "fetched": "2026-12-05T18:47:39.870088+00:00",
    "items": [
     {
      "title": "Systemcore Shipping Details",
@@ -41,7 +41,7 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-04T19:04:11.105089+00:00",
+   "fetched": "2026-12-05T18:47:40.517216+00:00",
    "items": [
     {
      "title": "Video Friday: The Robot You’ll Want to Hug",
@@ -151,8 +151,29 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-04T19:04:11.367823+00:00",
+   "fetched": "2026-12-05T18:47:40.656994+00:00",
    "items": [
+    {
+     "title": "How to choose the right perception for mobile robots",
+     "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-05T16:01:05+00:00"
+    },
+    {
+     "title": "Put the right intelligence in the right place",
+     "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-04T23:33:53+00:00"
+    },
+    {
+     "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+     "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-04T19:25:21+00:00"
+    },
     {
      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
      "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
@@ -236,30 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-11-30T17:35:20+00:00"
-    },
-    {
-     "title": "GXO doubling down on robotics in 2027",
-     "link": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-27T13:56:43+00:00"
-    },
-    {
-     "title": "How Vention is cutting factory programming from weeks to minutes",
-     "link": "https://www.therobotreport.com/how-vention-is-cutting-factory-programming-from-weeks-to-minutes/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-25T18:24:42+00:00"
-    },
-    {
-     "title": "FCC should focus on robot security, not country of origin",
-     "link": "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-25T17:00:07+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-04T19:04:11.367836+00:00"
+ "updated": "2026-12-05T18:47:40.657010+00:00"
 }
