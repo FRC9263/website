@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-05T18:47:39.870088+00:00",
+   "fetched": "2026-12-06T18:43:52.878486+00:00",
    "items": [
     {
      "title": "Systemcore Shipping Details",
@@ -41,7 +41,7 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-05T18:47:40.517216+00:00",
+   "fetched": "2026-12-06T18:43:53.305620+00:00",
    "items": [
     {
      "title": "Video Friday: The Robot You’ll Want to Hug",
@@ -151,7 +151,7 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-05T18:47:40.656994+00:00",
+   "fetched": "2026-12-06T18:43:53.574010+00:00",
    "items": [
     {
      "title": "How to choose the right perception for mobile robots",
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-12-05T18:47:40.657010+00:00"
+ "updated": "2026-12-06T18:43:53.574025+00:00"
 }
