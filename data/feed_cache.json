@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-06T18:43:52.878486+00:00",
+   "fetched": "2026-12-07T23:49:49.415880+00:00",
    "items": [
     {
      "title": "Systemcore Shipping Details",
@@ -41,8 +41,15 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-06T18:43:53.305620+00:00",
+   "fetched": "2026-12-07T23:49:49.833440+00:00",
    "items": [
+    {
+     "title": "The Ups and Downs of Robot Sounds",
+     "link": "https://spectrum.ieee.org/robot-sounds",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-05T14:00:01+00:00"
+    },
     {
      "title": "Video Friday: The Robot You’ll Want to Hug",
      "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
@@ -140,19 +147,26 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-10-19T13:00:03+00:00"
-    },
-    {
-     "title": "Video Friday: When Two Robots Become One",
-     "link": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-10-16T16:30:02+00:00"
     }
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-06T18:43:53.574010+00:00",
+   "fetched": "2026-12-07T23:49:50.024754+00:00",
    "items": [
+    {
+     "title": "AMD acquires robotics simulation developer Robotec.ai",
+     "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-07T22:08:42+00:00"
+    },
+    {
+     "title": "Inside Motional’s road to driverless robotaxis with Uber",
+     "link": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-07T18:53:47+00:00"
+    },
     {
      "title": "How to choose the right perception for mobile robots",
      "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
@@ -243,23 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-11-30T21:04:29+00:00"
-    },
-    {
-     "title": "Why humanoids need more than position feedback",
-     "link": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-30T18:22:07+00:00"
-    },
-    {
-     "title": "Can robots help America build nuclear reactors faster?",
-     "link": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-30T17:35:20+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-06T18:43:53.574025+00:00"
+ "updated": "2026-12-07T23:49:50.024763+00:00"
 }
