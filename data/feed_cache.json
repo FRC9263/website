@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-07T23:49:49.415880+00:00",
+   "fetched": "2026-12-08T21:57:08.193560+00:00",
    "items": [
     {
      "title": "Systemcore Shipping Details",
@@ -41,8 +41,15 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-07T23:49:49.833440+00:00",
+   "fetched": "2026-12-08T21:57:08.537834+00:00",
    "items": [
+    {
+     "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+     "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-08T13:00:01+00:00"
+    },
     {
      "title": "The Ups and Downs of Robot Sounds",
      "link": "https://spectrum.ieee.org/robot-sounds",
@@ -140,19 +147,19 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-10-23T15:30:02+00:00"
-    },
-    {
-     "title": "The Robot I Didn’t Expect to Build",
-     "link": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-10-19T13:00:03+00:00"
     }
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-07T23:49:50.024754+00:00",
+   "fetched": "2026-12-08T21:57:08.685215+00:00",
    "items": [
+    {
+     "title": "Burro’s mobile robots finding new fields of work",
+     "link": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-08T18:44:41+00:00"
+    },
     {
      "title": "AMD acquires robotics simulation developer Robotec.ai",
      "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
@@ -250,16 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-11-30T21:27:48+00:00"
-    },
-    {
-     "title": "China imposes export controls on robotics",
-     "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-30T21:04:29+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-07T23:49:50.024763+00:00"
+ "updated": "2026-12-08T21:57:08.685227+00:00"
 }
