@@ -1,8 +1,15 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-08T21:57:08.193560+00:00",
+   "fetched": "2026-12-10T00:55:14.842664+00:00",
    "items": [
+    {
+     "title": "2027 KitBot Shopping List",
+     "link": "https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027",
+     "source": "FIRST",
+     "group": "frc",
+     "date": "2026-12-09T14:51:30+00:00"
+    },
     {
      "title": "Systemcore Shipping Details",
      "link": "https://www.firstinspires.org/community-blog/2026-systemcore-shipping-details",
@@ -30,21 +37,14 @@
      "source": "FIRST",
      "group": "frc",
      "date": "2026-10-30T15:53:39+00:00"
-    },
-    {
-     "title": "2027 Event & Robot Rule Preview - Part 2",
-     "link": "https://www.firstinspires.org/community-blog/2026-event-robot-rule-preview-for-2027-season-part-2",
-     "source": "FIRST",
-     "group": "frc",
-     "date": "2026-10-22T16:18:04+00:00"
     }
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-08T21:57:08.537834+00:00",
+   "fetched": "2026-12-10T00:55:15.298368+00:00",
    "items": [
     {
-     "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
      "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
      "source": "IEEE Spectrum",
      "group": "world",
@@ -151,8 +151,36 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-08T21:57:08.685215+00:00",
+   "fetched": "2026-12-10T00:55:15.544159+00:00",
    "items": [
+    {
+     "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+     "link": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-09T23:29:14+00:00"
+    },
+    {
+     "title": "Inside Neuralink’s brain-controlled robot arm",
+     "link": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-09T19:41:35+00:00"
+    },
+    {
+     "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
+     "link": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-09T15:40:38+00:00"
+    },
+    {
+     "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+     "link": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-09T00:01:30+00:00"
+    },
     {
      "title": "Burro’s mobile robots finding new fields of work",
      "link": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
@@ -229,37 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-12-02T13:00:33+00:00"
-    },
-    {
-     "title": "Top 10 robotics stories of November 2026",
-     "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-01T19:59:21+00:00"
-    },
-    {
-     "title": "Proception takes hands-first approach with Pro-1 robot",
-     "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-01T17:08:29+00:00"
-    },
-    {
-     "title": "How Generative Bionics built a humanoid robot in six months",
-     "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-01T05:34:29+00:00"
-    },
-    {
-     "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-     "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-11-30T21:27:48+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-08T21:57:08.685227+00:00"
+ "updated": "2026-12-10T00:55:15.544175+00:00"
 }
