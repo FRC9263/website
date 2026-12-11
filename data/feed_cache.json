@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-10T00:55:14.842664+00:00",
+   "fetched": "2026-12-11T03:29:19.121060+00:00",
    "items": [
     {
      "title": "2027 KitBot Shopping List",
@@ -41,7 +41,7 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-10T00:55:15.298368+00:00",
+   "fetched": "2026-12-11T03:29:19.650433+00:00",
    "items": [
     {
      "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
@@ -151,8 +151,29 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-10T00:55:15.544159+00:00",
+   "fetched": "2026-12-11T03:29:19.822315+00:00",
    "items": [
+    {
+     "title": "How Hai Robotics doubled its contracted robots in three months",
+     "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-10T23:49:12+00:00"
+    },
+    {
+     "title": "Black Forest Labs acquires mimic robotics",
+     "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-10T21:46:09+00:00"
+    },
+    {
+     "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+     "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-10T16:27:27+00:00"
+    },
     {
      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
      "link": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
@@ -236,30 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-12-03T20:12:30+00:00"
-    },
-    {
-     "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-     "link": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-02T22:37:42+00:00"
-    },
-    {
-     "title": "Enchanted Tools enters liquidation, seeks buyer",
-     "link": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-02T17:34:07+00:00"
-    },
-    {
-     "title": "RealSense left one big company. Why is it joining another?",
-     "link": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-02T13:00:33+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-10T00:55:15.544175+00:00"
+ "updated": "2026-12-11T03:29:19.822333+00:00"
 }
