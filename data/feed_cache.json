@@ -1,8 +1,15 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-11T03:29:19.121060+00:00",
+   "fetched": "2026-12-12T03:23:15.054325+00:00",
    "items": [
+    {
+     "title": "New Global Control System Advisors",
+     "link": "https://www.firstinspires.org/community-blog/2026-new-global-control-system-advisors",
+     "source": "FIRST",
+     "group": "frc",
+     "date": "2026-12-11T18:28:39+00:00"
+    },
     {
      "title": "2027 KitBot Shopping List",
      "link": "https://www.firstinspires.org/community-blog/2026-kitbot-shopping-list-for-2027",
@@ -30,18 +37,11 @@
      "source": "FIRST",
      "group": "frc",
      "date": "2026-11-12T17:07:25+00:00"
-    },
-    {
-     "title": "Volunteer Registration & Volunteer Trainings",
-     "link": "https://www.firstinspires.org/community-blog/2026-volunteer-registration-and-volunteer-trainings",
-     "source": "FIRST",
-     "group": "frc",
-     "date": "2026-10-30T15:53:39+00:00"
     }
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-11T03:29:19.650433+00:00",
+   "fetched": "2026-12-12T03:23:15.506378+00:00",
    "items": [
     {
      "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
@@ -151,8 +151,22 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-11T03:29:19.822315+00:00",
+   "fetched": "2026-12-12T03:23:15.655629+00:00",
    "items": [
+    {
+     "title": "The hidden data problem holding back physical AI",
+     "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-11T22:37:08+00:00"
+    },
+    {
+     "title": "Why cataract surgery is an eye-opening challenge for robots",
+     "link": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-11T18:52:13+00:00"
+    },
     {
      "title": "How Hai Robotics doubled its contracted robots in three months",
      "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
@@ -243,23 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-12-04T19:25:21+00:00"
-    },
-    {
-     "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-     "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-03T22:58:50+00:00"
-    },
-    {
-     "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
-     "link": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-03T20:12:30+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-11T03:29:19.822333+00:00"
+ "updated": "2026-12-12T03:23:15.655643+00:00"
 }
