@@ -1,8 +1,15 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-16T04:45:13.177442+00:00",
+   "fetched": "2026-12-16T19:55:38.940635+00:00",
    "items": [
+    {
+     "title": "Introducing FIRST Green Light",
+     "link": "https://www.firstinspires.org/community-blog/2026-introducing-first-green-light",
+     "source": "FIRST",
+     "group": "frc",
+     "date": "2026-12-16T19:46:18+00:00"
+    },
     {
      "title": "New Global Control System Advisors",
      "link": "https://www.firstinspires.org/community-blog/2026-new-global-control-system-advisors",
@@ -30,19 +37,19 @@
      "source": "FIRST",
      "group": "frc",
      "date": "2026-11-17T16:39:04+00:00"
-    },
-    {
-     "title": "2027 Kit of Parts Reminders",
-     "link": "https://www.firstinspires.org/community-blog/2026-kit-of-parts-reminder-for-2027",
-     "source": "FIRST",
-     "group": "frc",
-     "date": "2026-11-12T17:07:25+00:00"
     }
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-16T04:45:13.603871+00:00",
+   "fetched": "2026-12-16T19:55:39.387077+00:00",
    "items": [
+    {
+     "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+     "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-16T15:00:02+00:00"
+    },
     {
      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
      "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
@@ -140,19 +147,47 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-11-04T18:47:21+00:00"
-    },
-    {
-     "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
-     "link": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-10-30T16:30:03+00:00"
     }
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-14T01:55:52.077797+00:00",
+   "fetched": "2026-12-16T19:55:39.680579+00:00",
    "items": [
+    {
+     "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+     "link": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-16T16:00:13+00:00"
+    },
+    {
+     "title": "Human delivery drivers are showing Spot the way",
+     "link": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-15T21:08:36+00:00"
+    },
+    {
+     "title": "ABB wants AI developers to put its robots to work",
+     "link": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-15T17:51:13+00:00"
+    },
+    {
+     "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+     "link": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-15T14:00:00+00:00"
+    },
+    {
+     "title": "Meet the robots helping FedEx deliver packages through the holidays",
+     "link": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-14T21:06:41+00:00"
+    },
     {
      "title": "The hidden data problem holding back physical AI",
      "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
@@ -222,44 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-12-08T18:44:41+00:00"
-    },
-    {
-     "title": "AMD acquires robotics simulation developer Robotec.ai",
-     "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-07T22:08:42+00:00"
-    },
-    {
-     "title": "Inside Motional’s road to driverless robotaxis with Uber",
-     "link": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-07T18:53:47+00:00"
-    },
-    {
-     "title": "How to choose the right perception for mobile robots",
-     "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-05T16:01:05+00:00"
-    },
-    {
-     "title": "Put the right intelligence in the right place",
-     "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-04T23:33:53+00:00"
-    },
-    {
-     "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-     "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-04T19:25:21+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-16T04:45:13.681956+00:00"
+ "updated": "2026-12-16T19:55:39.680595+00:00"
 }
