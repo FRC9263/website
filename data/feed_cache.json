@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-15T07:40:45.858795+00:00",
+   "fetched": "2026-12-16T04:45:13.177442+00:00",
    "items": [
     {
      "title": "New Global Control System Advisors",
@@ -41,8 +41,15 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-15T07:40:46.317336+00:00",
+   "fetched": "2026-12-16T04:45:13.603871+00:00",
    "items": [
+    {
+     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+     "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-15T09:00:02+00:00"
+    },
     {
      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
      "link": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
@@ -140,13 +147,6 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-10-30T16:30:03+00:00"
-    },
-    {
-     "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
-     "link": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-10-27T16:14:39+00:00"
     }
    ]
   },
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-12-15T07:40:46.427698+00:00"
+ "updated": "2026-12-16T04:45:13.681956+00:00"
 }
