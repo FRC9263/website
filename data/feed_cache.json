@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-16T19:55:38.940635+00:00",
+   "fetched": "2026-12-17T16:35:53.169852+00:00",
    "items": [
     {
      "title": "Introducing FIRST Green Light",
@@ -41,7 +41,7 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-16T19:55:39.387077+00:00",
+   "fetched": "2026-12-17T16:35:53.644785+00:00",
    "items": [
     {
      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -151,14 +151,28 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-16T19:55:39.680579+00:00",
+   "fetched": "2026-12-17T16:35:53.857426+00:00",
    "items": [
     {
-     "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
-     "link": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+     "title": "How to win your first customers in robotics",
+     "link": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
      "source": "The Robot Report",
      "group": "world",
-     "date": "2026-12-16T16:00:13+00:00"
+     "date": "2026-12-17T15:55:53+00:00"
+    },
+    {
+     "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+     "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-16T23:35:43+00:00"
+    },
+    {
+     "title": "The best of times, the worst of times: robotics investing in 2026",
+     "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-16T20:37:46+00:00"
     },
     {
      "title": "Human delivery drivers are showing Spot the way",
@@ -243,23 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-12-09T15:40:38+00:00"
-    },
-    {
-     "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-     "link": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-09T00:01:30+00:00"
-    },
-    {
-     "title": "Burro’s mobile robots finding new fields of work",
-     "link": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-08T18:44:41+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-16T19:55:39.680595+00:00"
+ "updated": "2026-12-17T16:35:53.857443+00:00"
 }
