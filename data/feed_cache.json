@@ -1,8 +1,15 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-17T16:35:53.169852+00:00",
+   "fetched": "2026-12-18T16:15:06.415597+00:00",
    "items": [
+    {
+     "title": "2027 Game Manual Updates",
+     "link": "https://www.firstinspires.org/community-blog/2027-game-manual-updates",
+     "source": "FIRST",
+     "group": "frc",
+     "date": "2026-12-17T16:55:11+00:00"
+    },
     {
      "title": "Introducing FIRST Green Light",
      "link": "https://www.firstinspires.org/community-blog/2026-introducing-first-green-light",
@@ -30,18 +37,11 @@
      "source": "FIRST",
      "group": "frc",
      "date": "2026-12-02T19:43:17+00:00"
-    },
-    {
-     "title": "Systemcore On-sale Date Update",
-     "link": "https://www.firstinspires.org/community-blog/2026-systemcore-on-sale-date-update",
-     "source": "FIRST",
-     "group": "frc",
-     "date": "2026-11-17T16:39:04+00:00"
     }
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-17T16:35:53.644785+00:00",
+   "fetched": "2026-12-18T16:15:06.998206+00:00",
    "items": [
     {
      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-12-17T16:35:53.857443+00:00"
+ "updated": "2026-12-18T16:15:07.149546+00:00"
 }
