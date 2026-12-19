@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-18T16:15:06.415597+00:00",
+   "fetched": "2026-12-19T15:28:31.724513+00:00",
    "items": [
     {
      "title": "2027 Game Manual Updates",
@@ -41,7 +41,7 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-18T16:15:06.998206+00:00",
+   "fetched": "2026-12-19T15:28:32.412356+00:00",
    "items": [
     {
      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -151,8 +151,29 @@
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-17T16:35:53.857426+00:00",
+   "fetched": "2026-12-19T15:28:32.606624+00:00",
    "items": [
+    {
+     "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+     "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-18T20:44:04+00:00"
+    },
+    {
+     "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+     "link": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-17T19:18:33+00:00"
+    },
+    {
+     "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+     "link": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-17T16:27:38+00:00"
+    },
     {
      "title": "How to win your first customers in robotics",
      "link": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
@@ -236,30 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-12-10T16:27:27+00:00"
-    },
-    {
-     "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-     "link": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-09T23:29:14+00:00"
-    },
-    {
-     "title": "Inside Neuralink’s brain-controlled robot arm",
-     "link": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-09T19:41:35+00:00"
-    },
-    {
-     "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-     "link": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-09T15:40:38+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-18T16:15:07.149546+00:00"
+ "updated": "2026-12-19T15:28:32.606642+00:00"
 }
