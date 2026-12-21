@@ -1,8 +1,15 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-20T15:41:33.594331+00:00",
+   "fetched": "2026-12-21T19:49:15.561959+00:00",
    "items": [
+    {
+     "title": "Advancement to the 2027 FIRST Championship presented by BAE Systems",
+     "link": "https://www.firstinspires.org/community-blog/2026-advancement-to-the-2027-first-championship-presented-by-bae-systems",
+     "source": "FIRST",
+     "group": "frc",
+     "date": "2026-12-21T19:16:31+00:00"
+    },
     {
      "title": "2027 Game Manual Updates",
      "link": "https://www.firstinspires.org/community-blog/2027-game-manual-updates",
@@ -30,19 +37,19 @@
      "source": "FIRST",
      "group": "frc",
      "date": "2026-12-09T14:51:30+00:00"
-    },
-    {
-     "title": "Systemcore Shipping Details",
-     "link": "https://www.firstinspires.org/community-blog/2026-systemcore-shipping-details",
-     "source": "FIRST",
-     "group": "frc",
-     "date": "2026-12-02T19:43:17+00:00"
     }
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-20T15:41:34.199793+00:00",
+   "fetched": "2026-12-21T19:49:15.953341+00:00",
    "items": [
+    {
+     "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+     "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-18T17:30:01+00:00"
+    },
     {
      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
      "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
@@ -140,19 +147,19 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-11-06T17:00:03+00:00"
-    },
-    {
-     "title": "Are Drone Ports the Next Annoying Tech Neighbor?",
-     "link": "https://spectrum.ieee.org/drone-delivery-noise",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-11-04T18:47:21+00:00"
     }
    ]
   },
   "https://www.therobotreport.com/feed/": {
-   "fetched": "2026-12-20T15:41:34.380862+00:00",
+   "fetched": "2026-12-21T19:49:16.149030+00:00",
    "items": [
+    {
+     "title": "The 2026 robotics year in review",
+     "link": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+     "source": "The Robot Report",
+     "group": "world",
+     "date": "2026-12-21T17:32:40+00:00"
+    },
     {
      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
@@ -250,16 +257,9 @@
      "source": "The Robot Report",
      "group": "world",
      "date": "2026-12-10T21:46:09+00:00"
-    },
-    {
-     "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-     "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-     "source": "The Robot Report",
-     "group": "world",
-     "date": "2026-12-10T16:27:27+00:00"
     }
    ]
   }
  },
- "updated": "2026-12-20T15:41:34.380874+00:00"
+ "updated": "2026-12-21T19:49:16.149041+00:00"
 }
