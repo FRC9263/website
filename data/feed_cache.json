@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-21T19:49:15.561959+00:00",
+   "fetched": "2026-12-22T17:33:39.651125+00:00",
    "items": [
     {
      "title": "Advancement to the 2027 FIRST Championship presented by BAE Systems",
@@ -41,10 +41,10 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-21T19:49:15.953341+00:00",
+   "fetched": "2026-12-22T17:33:40.316774+00:00",
    "items": [
     {
-     "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+     "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
      "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
      "source": "IEEE Spectrum",
      "group": "world",
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-12-21T19:49:16.149041+00:00"
+ "updated": "2026-12-22T17:33:40.451993+00:00"
 }
