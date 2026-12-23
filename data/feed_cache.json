@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-22T17:33:39.651125+00:00",
+   "fetched": "2026-12-23T17:18:02.417326+00:00",
    "items": [
     {
      "title": "Advancement to the 2027 FIRST Championship presented by BAE Systems",
@@ -41,8 +41,15 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-22T17:33:40.316774+00:00",
+   "fetched": "2026-12-23T17:18:02.799199+00:00",
    "items": [
+    {
+     "title": "The Top 5 Robotics Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-robots-stories-2026",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-23T15:00:02+00:00"
+    },
     {
      "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
      "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
@@ -140,13 +147,6 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-11-09T14:00:02+00:00"
-    },
-    {
-     "title": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
-     "link": "https://spectrum.ieee.org/video-friday-home-cable-robot",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-11-06T17:00:03+00:00"
     }
    ]
   },
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-12-22T17:33:40.451993+00:00"
+ "updated": "2026-12-23T17:18:02.915464+00:00"
 }
