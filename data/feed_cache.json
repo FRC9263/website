@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-23T17:18:02.417326+00:00",
+   "fetched": "2026-12-24T17:16:39.720186+00:00",
    "items": [
     {
      "title": "Advancement to the 2027 FIRST Championship presented by BAE Systems",
@@ -41,8 +41,15 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-23T17:18:02.799199+00:00",
+   "fetched": "2026-12-24T17:16:40.167692+00:00",
    "items": [
+    {
+     "title": "Humanoid Robots Take a Step Back From Legs",
+     "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-24T14:00:03+00:00"
+    },
     {
      "title": "The Top 5 Robotics Stories of 2026",
      "link": "https://spectrum.ieee.org/top-robots-stories-2026",
@@ -140,13 +147,6 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-11-13T17:30:03+00:00"
-    },
-    {
-     "title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
-     "link": "https://spectrum.ieee.org/agentic-robotics",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-11-09T14:00:02+00:00"
     }
    ]
   },
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-12-23T17:18:02.915464+00:00"
+ "updated": "2026-12-24T17:16:40.208805+00:00"
 }
