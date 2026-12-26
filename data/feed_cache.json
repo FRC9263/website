@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://www.firstinspires.org/community-blog/topic/frc/rss.xml": {
-   "fetched": "2026-12-25T17:14:33.787330+00:00",
+   "fetched": "2026-12-26T16:25:44.101987+00:00",
    "items": [
     {
      "title": "Advancement to the 2027 FIRST Championship presented by BAE Systems",
@@ -41,8 +41,15 @@
    ]
   },
   "https://feeds.feedburner.com/IeeeSpectrumRoboticsChannel": {
-   "fetched": "2026-12-25T17:14:34.211094+00:00",
+   "fetched": "2026-12-26T16:25:44.551927+00:00",
    "items": [
+    {
+     "title": "Video Friday: Happy Robot Holidays 2026!",
+     "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+     "source": "IEEE Spectrum",
+     "group": "world",
+     "date": "2026-12-25T17:00:02+00:00"
+    },
     {
      "title": "Humanoid Robots Take a Step Back From Legs",
      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
@@ -140,13 +147,6 @@
      "source": "IEEE Spectrum",
      "group": "world",
      "date": "2026-11-15T14:00:02+00:00"
-    },
-    {
-     "title": "Video Friday: NASA PROMISEs a New Moon Rover",
-     "link": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
-     "source": "IEEE Spectrum",
-     "group": "world",
-     "date": "2026-11-13T17:30:03+00:00"
     }
    ]
   },
@@ -261,5 +261,5 @@
    ]
   }
  },
- "updated": "2026-12-25T17:14:34.327488+00:00"
+ "updated": "2026-12-26T16:25:44.702028+00:00"
 }
